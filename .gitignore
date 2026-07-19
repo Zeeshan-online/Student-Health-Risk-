@@ -1,0 +1,21 @@
+# data files - too large for git, and competition data shouldn't be redistributed
+data/raw/*.csv
+data/processed/*.parquet
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# python cache
+__pycache__/
+*.pyc
+
+# outputs (submission files change every run, no need to track them)
+outputs/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# environment
+.env
